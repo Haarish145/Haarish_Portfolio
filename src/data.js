@@ -11,13 +11,13 @@ export const education=[
 export const interests=['SAP Application Development','Java Full-Stack Development','Database Management Systems']
 export const experience=['Web Development Intern, Prodigy InfoTech (online, 1 month, 2024)','Executed 5 web development tasks, gaining hands-on front-end experience.','Earned a recommendation for outstanding performance.']
 export const soft=['Communication','Adaptability','Focus','Collaboration','Decision Making']
-export const activities=['Hackathon at Coimbatore Institute of Technology (2025)','Power BI and Tableau boot camp (2025)','Forage simulations: Data Visualization and Gen AI Powered Data Analytics']
+export const activities=['Hackathon at Coimbatore Institute of Technology (2025)','Power BI and Tableau boot camp (2025)','Forage simulations: TATA Data Visualization and TATA Gen AI Powered Data Analytics']
 export const languages=['Tamil: speak, read, write','English: speak, read, write']
 
 
 // Paste your links between the quotes. Same order as projects.
 export const links=[
-{key:'controltower',github:'',live:''},
+{key:'controltower',github:'https://github.com/Haarish145/Control-Tower-AI',live:'https://control-tower-ai-h14.vercel.app/'},
 {key:'insurance',github:'',live:''},
 {key:'medivoice',github:'',live:''}]
 
@@ -25,4 +25,4 @@ export const links=[
 export const activityDetails=[
 {key:'hackathon',title:'Hackathon',text:'Participated in a hackathon at Coimbatore Institute of Technology (2025).'},
 {key:'bootcamp',title:'Power BI and Tableau boot camp',text:'Attended a Power BI and Tableau boot camp (2025).'},
-{key:'forage',title:'Forage job simulations',text:'Completed simulations in Data Visualization and Gen AI Powered Data Analytics.'}]
+{key:'forage',title:'Forage job simulations',text:'Completed simulations in TATA Data Visualization and TATA Gen AI Powered Data Analytics.'}]

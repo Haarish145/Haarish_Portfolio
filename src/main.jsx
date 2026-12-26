@@ -11,6 +11,7 @@ import {skills,projects,certs,education,interests,experience,soft,activities,lan
 import ProjectViewer,{openProject,EXP} from './ProjectViewer.jsx'
 import {autoBgm} from './audio.js'
 import Nav from './Nav.jsx'
+import ExperienceViewer from './ExperienceViewer.jsx'
 import './style.css'
 const tilt=e=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.transform=`perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*14}deg)`}
 const reset=e=>e.currentTarget.style.transform=''
@@ -30,7 +31,7 @@ const pages=[
 function App(){
   const [ready,set]=useState(false)
   if(!ready)return <Intro done={()=>set(true)}/>
-  return <><CertViewer names={certs}/><ProjectViewer/><Stars/><Voice/><main>
+  return <><CertViewer names={certs}/><ProjectViewer/><ExperienceViewer/><Stars/><Voice/><main>
     <Nav links={[['home','Home'],...pages]}/>
     <header id="home"><div><h1>Mohamed Haarish K</h1><p>Computer Science graduate seeking an entry-level SAP or Java developer role. SAP and AWS certified.</p>
       <a className="btn" href="mailto:haarishk2646@gmail.com">Hire me</a></div><div className="hero"><Photo/></div></header>

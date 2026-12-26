@@ -143,3 +143,7 @@ section.page{scroll-margin-top:60px}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.imap *{animation:none!important;transition:none!important}}
 .imap .town path{vector-effect:none}
+.folder{display:inline-flex;flex-direction:column;align-items:center;gap:4px;margin-top:8px;padding:10px 16px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;animation:folder .6s both}
+.folder em{font-style:normal;font-size:4rem;line-height:1;transition:transform .2s}
+.folder:hover em,.folder:focus-visible em{transform:scale(1.15) rotate(-4deg)}
+@keyframes folder{from{transform:scale(.3);opacity:0}}

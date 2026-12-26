@@ -16,7 +16,7 @@ export default function ProjectViewer(){
     return()=>{live=false}
   },[i])
   useEffect(()=>{const k=e=>{if(e.key==='Escape')zoom?setZoom(null):set(null)};addEventListener('keydown',k);return()=>removeEventListener('keydown',k)},[zoom])
-  if(i===null)return null
+  if(i===null||i===EXP)return null
   const [name,desc,stack]=items[i],{github,live,key,folder='projects'}=info[i]
   return <>
     <div className="modal" onClick={()=>set(null)}>

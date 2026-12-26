@@ -16,7 +16,7 @@ export default function Art({type}){
     {type==='interest'&&<div className="radar"><i/>{[['SAP','🧩'],['Java','☕'],['DBMS','🗄️']].map(([n,e],k)=><span key={n} style={{'--k':k}}><em>{e}</em>{n}</span>)}</div>}
     {type==='experience'&&<div className="laptop" role="button" tabIndex={0} aria-label="Open experience details" onClick={()=>openProject(EXP)} onKeyDown={e=>e.key==='Enter'&&openProject(EXP)}><div className="screen">{[1,2,3,4,5].map(k=><p key={k} style={{'--k':k}}>✓ Task {k} completed</p>)}</div><div className="base"/><div className="award">🏅</div></div>}
     {type==='soft'&&<div className="hive">{[['💬','Communication'],['🔄','Adaptability'],['🎯','Focus'],['🤝','Collaboration'],['🧭','Decisions']].map(([e,n],k)=><span key={n} style={{'--k':k}}><em>{e}</em>{n}</span>)}</div>}
-    {type==='activities'&&<div className="fan">{[['⚡','Hackathon'],['📊','Power BI + Tableau'],['🤖','Gen AI Analytics']].map(([e,n],k)=><button key={n} style={{'--k':k}} onClick={()=>openProject(EXP+1+k)}><em>{e}</em>{n}</button>)}</div>}
+    {type==='activities'&&<div className="fan">{[['⚡','Hackathon'],['📊','Power BI + Tableau'],['🤖','Data Visualization and Gen AI Powered Data Analytics']].map(([e,n],k)=><button key={n} style={{'--k':k}} onClick={()=>openProject(EXP+1+k)}><em>{e}</em>{n}</button>)}</div>}
     {type==='languages'&&<Earth/>}
     {type==='journey'&&<div className="school"><div className="cap">🎓</div>{books.map(([n,y],k)=><div key={n} className="book" style={{'--k':k}}><b>{n}</b><span>{y}</span></div>)}</div>}
   </>}</div>
