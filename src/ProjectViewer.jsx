@@ -1,4 +1,5 @@
 import {useEffect,useState} from 'react'
+import ProjectVideo from './ProjectVideo.jsx'
 import {projects,links,experience,activityDetails} from './data.js'
 export const EXP=projects.length
 const items=[...projects,['Experience',experience[0],'HTML, CSS, JavaScript front-end tasks'],...activityDetails.map(a=>[a.title,a.text,''])]
@@ -27,6 +28,7 @@ export default function ProjectViewer(){
           {github?<a className="btn" href={github} target="_blank" rel="noreferrer">GitHub</a>:<span>GitHub link not added yet</span>}
           {live?<a className="btn" href={live} target="_blank" rel="noreferrer">Live demo</a>:<span>Hosting link not added yet</span>}
         </div>}
+        <ProjectVideo key={folder+key} folder={folder} file={key} title={name}/>
         {pics.length?<div className="thumbs">{pics.map((s,n)=><button key={s} onClick={()=>setZoom(s)}><img src={s} alt={`${name} screenshot ${n+1}`} {...lock}/></button>)}</div>
         :<p className="note">No screenshots yet: add public/{folder}/{key}1.jpg</p>}
       </div>

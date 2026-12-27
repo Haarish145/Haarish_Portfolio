@@ -147,3 +147,4 @@ section.page{scroll-margin-top:60px}
 .folder em{font-style:normal;font-size:4rem;line-height:1;transition:transform .2s}
 .folder:hover em,.folder:focus-visible em{transform:scale(1.15) rotate(-4deg)}
 @keyframes folder{from{transform:scale(.3);opacity:0}}
+.player{display:block;width:100%;max-height:75vh;background:#000}
